@@ -38,7 +38,7 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### Features
 * **Zero-Allocation Ring Buffer:** $O(1)$ pre-allocated circular buffer (`EventRingBuffer`) for high-frequency gesture, navigation, network, and lifecycle events without GC overhead.
-* **Deterministic Test Synthesizer:** Pure-Dart CLI (`dart run flight_recorder:synthesize`) converting `.flightlog` recordings into reproducible `testWidgets` Dart test scripts.
+* **Deterministic Test Synthesizer:** Pure-Dart CLI (`dart run flight_blackbox:synthesize`) converting `.flightlog` recordings into reproducible `testWidgets` Dart test scripts.
 * **Semantic Hit-Test Resolution:** Walk render tree to resolve `find.byKey`, `find.text`, `find.byType`, and `SemanticsNode.label` instead of brittle screen coordinates.
 * **Keyboard & IME Recording:** Intercept `flutter/textinput` channel with real-time PII redaction and `tester.enterText` synthesis.
 * **Platform Channel Replay Binding:** Automatically stub `MethodChannel` invocations via `PlatformChannelReplayBinding.installAll` to eliminate `MissingPluginException` in headless test environments.

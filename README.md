@@ -76,7 +76,7 @@ flowchart TD
 
 ```yaml
 dependencies:
-  flight_blackbox: ^0.1.0
+  flight_blackbox: ^0.3.0
 ```
 
 ### 2. Initialize in `main.dart`
