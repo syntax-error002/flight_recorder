@@ -95,9 +95,18 @@ flight_recorder/
 
 ## 4. Finding & Claiming Issues (`woc-2027`)
 
-- Look for open issues tagged with **`woc-2027`** (and **`good first issue`** for starter tasks).
+- Look for open issues tagged with **`woc-2027`** (and **`good first issue`** for starter tasks): [open `woc-2027` issues](https://github.com/syntax-error002/flight_recorder/issues?q=is%3Aissue+is%3Aopen+label%3Awoc-2027).
 - Comment on the issue to ask for assignment before starting work so multiple contributors do not duplicate effort.
 - If you want to propose a new bug fix or enhancement, open an issue first to align with the maintainers on scope.
+
+### Assignment rules
+
+- **Wait to be assigned.** An issue is yours once a maintainer assigns it to you on GitHub. Asking in a comment is not the same as being assigned.
+- **First come, first served.** When several people ask for the same issue, the earliest request is considered first.
+- **One starter issue at a time.** Hold at most one assigned `good first issue` at a time, so every participant gets a chance. Once your PR is merged, ask for the next one.
+- **PRs for unassigned issues** may be closed or put on hold if the issue is assigned to someone else.
+- **Stay active.** If an assigned issue has no PR or progress update for **7 days**, it may be unassigned and offered to the next person. Comment on the issue if you need more time or help.
+- **CI approval for first-time contributors.** GitHub asks a maintainer to approve workflow runs on a first-time contributor's PR, so your checks may show *"waiting for approval"* until a maintainer approves them. This is expected.
 
 ---
 
@@ -158,6 +167,12 @@ Before requesting a review from maintainers/mentors, confirm:
 
 ---
 
-## 7. License
+## 7. Code of Conduct
+
+Everyone taking part in this project is expected to follow our [Code of Conduct](CODE_OF_CONDUCT.md). Be respectful and patient with other contributors and reviewers.
+
+---
+
+## 8. License
 
 By contributing to this repository, you agree that your contributions will be licensed under the **BSD 3-Clause License** (see [LICENSE](LICENSE)).

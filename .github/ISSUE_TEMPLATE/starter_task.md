@@ -19,4 +19,4 @@ assignees: ''
 - [ ] Formatted with `dart format lib test bin`
 
 ## Notes for Contributors
-Comment on this issue to request assignment before opening a PR. See [CONTRIBUTING.md](../../CONTRIBUTING.md) for local setup steps.
+Comment on this issue to request assignment and wait to be assigned before opening a PR (see the assignment rules). See [CONTRIBUTING.md](https://github.com/syntax-error002/flight_recorder/blob/main/CONTRIBUTING.md) for local setup steps.

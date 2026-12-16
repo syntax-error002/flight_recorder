@@ -245,3 +245,13 @@ Wrap your app with `FlightRecorderOverlay` in staging or dogfood builds. A float
 - A live event stream showing recent pointer events, navigation history, and network calls.
 - **Export `.flightlog`** to share directly on GitHub or Jira.
 - **Copy Dart Test** to clipboard to immediately paste into your test suite.
+
+---
+
+## Contributing
+
+Contributions are welcome, including through **Elite Coders Winter of Code 2027**. Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup steps and assignment rules, then pick an open [`woc-2027` issue](https://github.com/syntax-error002/flight_recorder/issues?q=is%3Aissue+is%3Aopen+label%3Awoc-2027). Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## License
+
+BSD 3-Clause. See [LICENSE](LICENSE).
