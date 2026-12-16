@@ -46,6 +46,50 @@ void main() {
       }
       expect(results, ['a', 'b']);
     });
+
+    test('capacity 1 overwrites on every subsequent add', () {
+      final buffer = EventRingBuffer<int>(1);
+      buffer.add(10);
+      expect(buffer.isFull, isTrue);
+      expect(buffer.toList(), [10]);
+
+      buffer.add(20);
+      expect(buffer.length, 1);
+      expect(buffer.toList(), [20]);
+    });
+
+    test('addAll retains only the latest capacity items when input exceeds capacity', () {
+      final buffer = EventRingBuffer<int>(3);
+      buffer.addAll([1, 2, 3, 4, 5]);
+      expect(buffer.length, 3);
+      expect(buffer.toList(), [3, 4, 5]);
+    });
+
+    test('clear resets state and allows subsequent add calls', () {
+      final buffer = EventRingBuffer<int>(2);
+      buffer.addAll([1, 2]);
+      buffer.clear();
+      expect(buffer.isEmpty, isTrue);
+      expect(buffer.toList(), isEmpty);
+
+      buffer.add(99);
+      expect(buffer.length, 1);
+      expect(buffer.toList(), [99]);
+    });
+
+    test('iterator.current throws StateError before moveNext and after completion', () {
+      final buffer = EventRingBuffer<int>(2);
+      buffer.addAll([1, 2]);
+      final it = buffer.iterator;
+
+      expect(() => it.current, throwsStateError);
+      expect(it.moveNext(), isTrue);
+      expect(it.current, 1);
+      expect(it.moveNext(), isTrue);
+      expect(it.current, 2);
+      expect(it.moveNext(), isFalse);
+      expect(() => it.current, throwsStateError);
+    });
   });
 
   group('RedactionEngine Tests', () {
