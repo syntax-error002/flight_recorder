@@ -152,6 +152,7 @@ dart run flight_blackbox:synthesize \
 | `--description` | `-d` | Test description inside `testWidgets` | `Reproduced Flight Session Test` |
 | `--key` | `-k` | Decryption passphrase for `.eflightlog` | `null` |
 | `--harness` | `-H` | Generates `test/flight_harness.dart` (`auto`, `riverpod`, `bloc`, `get_it`, `provider`) | `null` |
+| `--version` | `-v` | Print the package version | |
 
 ---
 

@@ -2,6 +2,8 @@ import 'dart:io';
 import 'package:args/args.dart';
 import 'package:flight_blackbox/flight_blackbox_core.dart';
 
+const packageVersion = '0.3.0';
+
 void main(List<String> arguments) async {
   final parser = ArgParser()
     ..addOption(
@@ -50,6 +52,12 @@ void main(List<String> arguments) async {
       abbr: 'h',
       negatable: false,
       help: 'Display usage help',
+    )
+    ..addFlag(
+      'version',
+      abbr: 'v',
+      negatable: false,
+      help: 'Print the package version',
     );
 
   try {
@@ -58,6 +66,11 @@ void main(List<String> arguments) async {
     if (results['help'] as bool) {
       stdout.writeln('Flight Recorder Test Synthesizer');
       stdout.writeln(parser.usage);
+      exit(0);
+    }
+
+    if (results['version'] as bool) {
+      stdout.writeln(packageVersion);
       exit(0);
     }
 
